@@ -1,9 +1,16 @@
 {
   "source": "Spaceflight News API / third-party aggregated headlines",
-  "fetched_at": "2026-12-04T21:32:29Z",
+  "fetched_at": "2026-12-04T22:31:43Z",
   "status": "ok",
   "message": "新闻是第三方聚合，未自动核实真实性或利好利空",
   "articles": [
+    {
+      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+      "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+      "source": "Spaceflight Now",
+      "published_at": "2026-12-04T21:48:47Z",
+      "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC), before tilting into a northeasterly trajectory and accelerating to more than 20 times the speed of sound, powering its payloads to their destination orbits. Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites and deployed all five craft over the course of the roughly two-hour mission. "
+    },
     {
       "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
       "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
@@ -136,13 +143,6 @@
       "source": "Arstechnica",
       "published_at": "2026-11-15T00:40:59Z",
       "summary": "It felt like stepping into the future."
-    },
-    {
-      "title": "SpaceX Catches a Starship",
-      "url": "https://spacepolicyonline.com/news/spacex-catches-a-starship/",
-      "source": "SpacePolicyOnline.com",
-      "published_at": "2026-11-14T21:53:18Z",
-      "summary": "SpaceX’s 15th Starship Integrated Flight Test (IFT-15) returned to Earth today and was “caught” back at the launch tower after orbiting Earth 14 times. It’s a milestone achievement for the […]"
     }
   ]
 }
