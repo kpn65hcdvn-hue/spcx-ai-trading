@@ -1,9 +1,16 @@
 {
   "source": "Spaceflight News API / third-party aggregated headlines",
-  "fetched_at": "2026-12-05T18:39:49Z",
+  "fetched_at": "2026-12-05T19:41:51Z",
   "status": "ok",
   "message": "新闻是第三方聚合，未自动核实真实性或利好利空",
   "articles": [
+    {
+      "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+      "source": "Spaceflight Now",
+      "published_at": "2026-12-05T18:44:12Z",
+      "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC). "
+    },
     {
       "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
       "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
@@ -136,13 +143,6 @@
       "source": "European Spaceflight",
       "published_at": "2026-11-16T17:50:24Z",
       "summary": "The UK government has defended the resilience of its satellite-based military communications, saying that while it uses SpaceX’s Starshield service, it does not depend on any single commercial provider for critical communications. The assurance comes amid concerns about reliance on SpaceX after it emerged that restrictions had been placed on Ukraine’s access to the company’s […]\nThe post UK MOD Defends Satcom Resilience Amid SpaceX Starshield Concerns appeared first on European Spaceflight."
-    },
-    {
-      "title": "With Starship catch, SpaceX still shows it can dazzle the world",
-      "url": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
-      "source": "Arstechnica",
-      "published_at": "2026-11-15T00:40:59Z",
-      "summary": "It felt like stepping into the future."
     }
   ]
 }
