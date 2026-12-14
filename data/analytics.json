@@ -1,41 +1,41 @@
 {
   "source": "HTX completed candles; rule-based educational research",
-  "fetched_at": "2026-12-14T11:46:13Z",
+  "fetched_at": "2026-12-14T13:27:34Z",
   "status": "ok",
   "analysis_version": "V4",
   "frames": {
     "15m": {
       "state": "ok",
-      "label": "偏空观察",
-      "reason": "EMA10<EMA25、RSI 30-50且最近完整K线量比≥1.2",
-      "ema10": 144.4069,
-      "ema25": 144.5748,
-      "rsi14": 34.66,
-      "volume_ratio": 2.232,
+      "label": "观望",
+      "reason": "趋势、动量或放量条件不同时满足",
+      "ema10": 144.3026,
+      "ema25": 144.4584,
+      "rsi14": 42.94,
+      "volume_ratio": 0.106,
       "count": 199,
-      "last_closed_at": "2026-12-14T11:30:00+00:00"
+      "last_closed_at": "2026-12-14T13:00:00+00:00"
     },
     "1h": {
       "state": "ok",
-      "label": "观望",
-      "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 144.647,
-      "ema25": 144.6444,
-      "rsi14": 45.49,
-      "volume_ratio": 5.9,
+      "label": "偏空观察",
+      "reason": "EMA10<EMA25、RSI 30-50且最近完整K线量比≥1.2",
+      "ema10": 144.5495,
+      "ema25": 144.601,
+      "rsi14": 47.59,
+      "volume_ratio": 8.864,
       "count": 199,
-      "last_closed_at": "2026-12-14T10:00:00+00:00"
+      "last_closed_at": "2026-12-14T12:00:00+00:00"
     },
     "4h": {
       "state": "ok",
       "label": "观望",
       "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 144.5355,
-      "ema25": 142.4101,
-      "rsi14": 62.54,
-      "volume_ratio": 0.096,
+      "ema10": 144.4982,
+      "ema25": 142.5578,
+      "rsi14": 46.63,
+      "volume_ratio": 0.725,
       "count": 199,
-      "last_closed_at": "2026-12-14T04:00:00+00:00"
+      "last_closed_at": "2026-12-14T08:00:00+00:00"
     }
   },
   "consensus": {
@@ -45,9 +45,9 @@
   "backtest": {
     "status": "insufficient",
     "bars": 199,
-    "trades": 17,
-    "win_rate_pct": 29.41,
-    "total_return_pct": -3.14,
+    "trades": 18,
+    "win_rate_pct": 27.78,
+    "total_return_pct": -3.46,
     "max_drawdown_pct": 7.28,
     "fee_per_side_bps": 10,
     "slippage_per_side_bps": 5,
