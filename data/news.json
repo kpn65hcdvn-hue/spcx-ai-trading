@@ -1,9 +1,16 @@
 {
   "source": "Spaceflight News API / third-party aggregated headlines",
-  "fetched_at": "2026-12-14T01:04:02Z",
+  "fetched_at": "2026-12-14T02:57:46Z",
   "status": "ok",
   "message": "新闻是第三方聚合，未自动核实真实性或利好利空",
   "articles": [
+    {
+      "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+      "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+      "source": "Spaceflight Now",
+      "published_at": "2026-12-14T01:15:02Z",
+      "summary": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC). "
+    },
     {
       "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
       "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
@@ -136,13 +143,6 @@
       "source": "Spaceflight Now",
       "published_at": "2026-11-21T16:50:51Z",
       "summary": "The NROL-136 mission will be the fourth launch of the year supporting the agency’s proliferated architecture satellite constellation in low Earth orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 4:16 a.m. PST (7:16 a.m. EST / 1216 UTC)."
-    },
-    {
-      "title": "Incoming House chair threatens SpaceX funding over Ukraine controversy",
-      "url": "https://arstechnica.com/space/2026/11/incoming-house-chair-threatens-spacex-funding-over-ukraine-controversy/",
-      "source": "Arstechnica",
-      "published_at": "2026-11-20T22:16:51Z",
-      "summary": "\"Explain the changes that were made to the Starshield service in October 2026.\""
     }
   ]
 }
