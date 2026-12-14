@@ -1,9 +1,16 @@
 {
   "source": "Spaceflight News API / third-party aggregated headlines",
-  "fetched_at": "2026-12-14T21:17:43Z",
+  "fetched_at": "2026-12-14T22:39:06Z",
   "status": "ok",
   "message": "新闻是第三方聚合，未自动核实真实性或利好利空",
   "articles": [
+    {
+      "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "source": "Arstechnica",
+      "published_at": "2026-12-14T21:28:02Z",
+      "summary": "\"The booster is meant to land with tiny residuals.\""
+    },
     {
       "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
       "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
@@ -136,13 +143,6 @@
       "source": "NASASpaceflight",
       "published_at": "2026-11-25T01:06:02Z",
       "summary": "Ten rockets are set to launch over the next week, with three visiting two different…\r\nThe post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com."
-    },
-    {
-      "title": "Live coverage: SpaceX to launch classified payload for the U.S. Space Force",
-      "url": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
-      "source": "Spaceflight Now",
-      "published_at": "2026-11-23T22:21:32Z",
-      "summary": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC)."
     }
   ]
 }
