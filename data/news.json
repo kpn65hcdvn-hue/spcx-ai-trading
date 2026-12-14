@@ -1,9 +1,16 @@
 {
   "source": "Spaceflight News API / third-party aggregated headlines",
-  "fetched_at": "2026-12-14T02:57:46Z",
+  "fetched_at": "2026-12-14T04:52:57Z",
   "status": "ok",
   "message": "新闻是第三方聚合，未自动核实真实性或利好利空",
   "articles": [
+    {
+      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+      "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+      "source": "Spaceflight Now",
+      "published_at": "2026-12-14T03:15:41Z",
+      "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge. "
+    },
     {
       "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
       "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
@@ -136,13 +143,6 @@
       "source": "Spaceflight Now",
       "published_at": "2026-11-23T22:21:32Z",
       "summary": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC)."
-    },
-    {
-      "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the National Reconnaissance Office",
-      "url": "https://spaceflightnow.com/2026/11/21/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-national-reconnaissance-office-3/",
-      "source": "Spaceflight Now",
-      "published_at": "2026-11-21T16:50:51Z",
-      "summary": "The NROL-136 mission will be the fourth launch of the year supporting the agency’s proliferated architecture satellite constellation in low Earth orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 4:16 a.m. PST (7:16 a.m. EST / 1216 UTC)."
     }
   ]
 }
