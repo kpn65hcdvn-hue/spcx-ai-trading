@@ -1,6 +1,6 @@
 {
   "source": "HTX completed candles; rule-based educational research",
-  "fetched_at": "2026-12-17T15:30:05Z",
+  "fetched_at": "2026-12-17T16:17:10Z",
   "status": "ok",
   "analysis_version": "V4",
   "frames": {
@@ -8,34 +8,34 @@
       "state": "ok",
       "label": "观望",
       "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 150.1179,
-      "ema25": 149.8146,
-      "rsi14": 52.95,
-      "volume_ratio": 0.74,
+      "ema10": 150.1146,
+      "ema25": 149.8794,
+      "rsi14": 49.9,
+      "volume_ratio": 0.024,
       "count": 199,
-      "last_closed_at": "2026-12-17T15:15:00+00:00"
+      "last_closed_at": "2026-12-17T16:00:00+00:00"
     },
     "1h": {
       "state": "ok",
       "label": "观望",
       "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 149.6684,
-      "ema25": 149.1086,
-      "rsi14": 85.75,
-      "volume_ratio": 30.372,
+      "ema10": 149.7178,
+      "ema25": 149.1725,
+      "rsi14": 66.08,
+      "volume_ratio": 0.948,
       "count": 199,
-      "last_closed_at": "2026-12-17T14:00:00+00:00"
+      "last_closed_at": "2026-12-17T15:00:00+00:00"
     },
     "4h": {
       "state": "ok",
-      "label": "观望",
-      "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 148.5955,
-      "ema25": 147.035,
-      "rsi14": 64.1,
-      "volume_ratio": 0.59,
+      "label": "偏多观察",
+      "reason": "EMA10>EMA25、RSI 50-70且最近完整K线量比≥1.2",
+      "ema10": 148.84,
+      "ema25": 147.2585,
+      "rsi14": 63.3,
+      "volume_ratio": 6.194,
       "count": 199,
-      "last_closed_at": "2026-12-17T08:00:00+00:00"
+      "last_closed_at": "2026-12-17T12:00:00+00:00"
     }
   },
   "consensus": {
@@ -45,9 +45,9 @@
   "backtest": {
     "status": "insufficient",
     "bars": 199,
-    "trades": 25,
-    "win_rate_pct": 24.0,
-    "total_return_pct": -6.1,
+    "trades": 24,
+    "win_rate_pct": 20.83,
+    "total_return_pct": -6.65,
     "max_drawdown_pct": 8.96,
     "fee_per_side_bps": 10,
     "slippage_per_side_bps": 5,
