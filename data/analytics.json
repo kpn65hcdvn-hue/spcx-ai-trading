@@ -1,6 +1,6 @@
 {
   "source": "HTX completed candles; rule-based educational research",
-  "fetched_at": "2026-12-17T16:17:10Z",
+  "fetched_at": "2026-12-17T17:02:02Z",
   "status": "ok",
   "analysis_version": "V4",
   "frames": {
@@ -8,23 +8,23 @@
       "state": "ok",
       "label": "观望",
       "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 150.1146,
-      "ema25": 149.8794,
-      "rsi14": 49.9,
-      "volume_ratio": 0.024,
+      "ema10": 150.2391,
+      "ema25": 149.9889,
+      "rsi14": 50.66,
+      "volume_ratio": 0.019,
       "count": 199,
-      "last_closed_at": "2026-12-17T16:00:00+00:00"
+      "last_closed_at": "2026-12-17T16:45:00+00:00"
     },
     "1h": {
       "state": "ok",
       "label": "观望",
       "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 149.7178,
-      "ema25": 149.1725,
-      "rsi14": 66.08,
-      "volume_ratio": 0.948,
+      "ema10": 149.8109,
+      "ema25": 149.2539,
+      "rsi14": 66.67,
+      "volume_ratio": 0.341,
       "count": 199,
-      "last_closed_at": "2026-12-17T15:00:00+00:00"
+      "last_closed_at": "2026-12-17T16:00:00+00:00"
     },
     "4h": {
       "state": "ok",
