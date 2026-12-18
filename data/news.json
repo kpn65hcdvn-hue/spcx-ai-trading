@@ -1,9 +1,16 @@
 {
   "source": "Spaceflight News API / third-party aggregated headlines",
-  "fetched_at": "2026-12-18T01:56:17Z",
+  "fetched_at": "2026-12-18T02:49:48Z",
   "status": "ok",
   "message": "新闻是第三方聚合，未自动核实真实性或利好利空",
   "articles": [
+    {
+      "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+      "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+      "source": "Spaceflight Now",
+      "published_at": "2026-12-18T02:17:01Z",
+      "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas. "
+    },
     {
       "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
       "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
@@ -136,13 +143,6 @@
       "source": "NASASpaceflight",
       "published_at": "2026-11-26T22:40:55Z",
       "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1…\nThe post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com."
-    },
-    {
-      "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
-      "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
-      "source": "Spaceflight Now",
-      "published_at": "2026-11-26T01:27:58Z",
-      "summary": "The authorization granted by the Federal Communications Commission requires SpaceX to deploy the first of these satellites by Nov. 25, 2033. The full constellation is required to be operational no later than Nov. 25, 2040. "
     }
   ]
 }
