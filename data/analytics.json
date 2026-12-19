@@ -1,6 +1,6 @@
 {
   "source": "HTX completed candles; rule-based educational research",
-  "fetched_at": "2026-12-19T19:37:58Z",
+  "fetched_at": "2026-12-19T20:14:34Z",
   "status": "ok",
   "analysis_version": "V4",
   "frames": {
@@ -8,34 +8,34 @@
       "state": "ok",
       "label": "观望",
       "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 156.8905,
-      "ema25": 156.9082,
-      "rsi14": 41.75,
-      "volume_ratio": 0.04,
+      "ema10": 156.8272,
+      "ema25": 156.8774,
+      "rsi14": 37.5,
+      "volume_ratio": 0.038,
       "count": 199,
-      "last_closed_at": "2026-12-19T19:15:00+00:00"
+      "last_closed_at": "2026-12-19T19:45:00+00:00"
     },
     "1h": {
       "state": "ok",
-      "label": "偏多观察",
-      "reason": "EMA10>EMA25、RSI 50-70且最近完整K线量比≥1.2",
-      "ema10": 156.7938,
-      "ema25": 155.7024,
-      "rsi14": 54.11,
-      "volume_ratio": 15.016,
+      "label": "观望",
+      "reason": "趋势、动量或放量条件不同时满足",
+      "ema10": 156.7749,
+      "ema25": 155.7783,
+      "rsi14": 43.45,
+      "volume_ratio": 0.117,
       "count": 199,
-      "last_closed_at": "2026-12-19T18:00:00+00:00"
+      "last_closed_at": "2026-12-19T19:00:00+00:00"
     },
     "4h": {
       "state": "ok",
       "label": "观望",
       "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 154.3614,
-      "ema25": 151.459,
-      "rsi14": 76.0,
-      "volume_ratio": 0.223,
+      "ema10": 154.7848,
+      "ema25": 151.8614,
+      "rsi14": 72.05,
+      "volume_ratio": 1.737,
       "count": 199,
-      "last_closed_at": "2026-12-19T12:00:00+00:00"
+      "last_closed_at": "2026-12-19T16:00:00+00:00"
     }
   },
   "consensus": {
@@ -45,10 +45,10 @@
   "backtest": {
     "status": "insufficient",
     "bars": 199,
-    "trades": 25,
-    "win_rate_pct": 20.0,
-    "total_return_pct": -11.83,
-    "max_drawdown_pct": 11.83,
+    "trades": 26,
+    "win_rate_pct": 19.23,
+    "total_return_pct": -12.18,
+    "max_drawdown_pct": 12.18,
     "fee_per_side_bps": 10,
     "slippage_per_side_bps": 5,
     "funding_sensitivity_bps_per_trade": 0,
