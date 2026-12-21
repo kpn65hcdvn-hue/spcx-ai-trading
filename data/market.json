@@ -1,23 +1,15 @@
 {
   "source": "HTX public USDT-margined swaps",
   "symbol": "SPCX-USDT",
-  "fetched_at": "2026-12-21T05:45:53Z",
+  "fetched_at": "2026-12-21T06:48:09Z",
   "status": "ok",
   "message": "官方公开行情；非推送实时流，按后台定时更新",
-  "last_price": 155.56,
+  "last_price": 155.81,
   "open_24h": 155.49,
   "high_24h": 156.74,
   "low_24h": 154.33,
-  "volume_24h": 141632.0,
+  "volume_24h": 143290.0,
   "candles": [
-    {
-      "time": 1797472800,
-      "open": 148.46,
-      "high": 148.85,
-      "low": 148.2,
-      "close": 148.69,
-      "vol": 15026.0
-    },
     {
       "time": 1797476400,
       "open": 148.8,
@@ -805,10 +797,18 @@
     {
       "time": 1797829200,
       "open": 155.77,
-      "high": 155.77,
+      "high": 155.87,
       "low": 155.37,
-      "close": 155.56,
-      "vol": 2350.0
+      "close": 155.67,
+      "vol": 3102.0
+    },
+    {
+      "time": 1797832800,
+      "open": 155.74,
+      "high": 155.96,
+      "low": 155.53,
+      "close": 155.81,
+      "vol": 4034.0
     }
   ],
   "contract_size": 0.01,
