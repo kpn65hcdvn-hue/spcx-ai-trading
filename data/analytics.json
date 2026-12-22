@@ -1,41 +1,41 @@
 {
   "source": "HTX completed candles; rule-based educational research",
-  "fetched_at": "2026-12-22T17:44:27Z",
+  "fetched_at": "2026-12-22T22:32:01Z",
   "status": "ok",
   "analysis_version": "V4",
   "frames": {
     "15m": {
       "state": "ok",
-      "label": "观望",
-      "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 148.6366,
-      "ema25": 149.9539,
-      "rsi14": 18.64,
-      "volume_ratio": 0.034,
+      "label": "偏多观察",
+      "reason": "EMA10>EMA25、RSI 50-70且最近完整K线量比≥1.2",
+      "ema10": 151.2071,
+      "ema25": 150.684,
+      "rsi14": 62.81,
+      "volume_ratio": 1.418,
       "count": 199,
-      "last_closed_at": "2026-12-22T17:15:00+00:00"
+      "last_closed_at": "2026-12-22T22:15:00+00:00"
     },
     "1h": {
       "state": "ok",
-      "label": "观望",
-      "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 150.7397,
-      "ema25": 152.2452,
-      "rsi14": 8.01,
-      "volume_ratio": 1.97,
+      "label": "偏空观察",
+      "reason": "EMA10<EMA25、RSI 30-50且最近完整K线量比≥1.2",
+      "ema10": 150.5655,
+      "ema25": 151.6097,
+      "rsi14": 46.04,
+      "volume_ratio": 1.519,
       "count": 199,
-      "last_closed_at": "2026-12-22T16:00:00+00:00"
+      "last_closed_at": "2026-12-22T21:00:00+00:00"
     },
     "4h": {
       "state": "ok",
-      "label": "观望",
-      "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 152.6855,
-      "ema25": 153.1858,
-      "rsi14": 23.66,
-      "volume_ratio": 7.365,
+      "label": "偏空观察",
+      "reason": "EMA10<EMA25、RSI 30-50且最近完整K线量比≥1.2",
+      "ema10": 152.1881,
+      "ema25": 152.9369,
+      "rsi14": 32.2,
+      "volume_ratio": 2.297,
       "count": 199,
-      "last_closed_at": "2026-12-22T12:00:00+00:00"
+      "last_closed_at": "2026-12-22T16:00:00+00:00"
     }
   },
   "consensus": {
@@ -45,10 +45,10 @@
   "backtest": {
     "status": "insufficient",
     "bars": 199,
-    "trades": 23,
-    "win_rate_pct": 21.74,
-    "total_return_pct": -10.59,
-    "max_drawdown_pct": 10.59,
+    "trades": 21,
+    "win_rate_pct": 23.81,
+    "total_return_pct": -10.06,
+    "max_drawdown_pct": 10.06,
     "fee_per_side_bps": 10,
     "slippage_per_side_bps": 5,
     "funding_sensitivity_bps_per_trade": 0,
