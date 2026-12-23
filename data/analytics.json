@@ -1,6 +1,6 @@
 {
   "source": "HTX completed candles; rule-based educational research",
-  "fetched_at": "2026-12-23T16:56:38Z",
+  "fetched_at": "2026-12-23T21:54:01Z",
   "status": "ok",
   "analysis_version": "V4",
   "frames": {
@@ -8,34 +8,34 @@
       "state": "ok",
       "label": "观望",
       "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 157.6631,
-      "ema25": 155.7168,
-      "rsi14": 74.25,
-      "volume_ratio": 0.118,
+      "ema10": 155.757,
+      "ema25": 156.0716,
+      "rsi14": 17.14,
+      "volume_ratio": 1.061,
       "count": 199,
-      "last_closed_at": "2026-12-23T16:30:00+00:00"
+      "last_closed_at": "2026-12-23T21:30:00+00:00"
     },
     "1h": {
       "state": "ok",
       "label": "观望",
       "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 154.3858,
-      "ema25": 153.0437,
-      "rsi14": 82.28,
-      "volume_ratio": 2.121,
+      "ema10": 155.6745,
+      "ema25": 154.2107,
+      "rsi14": 63.27,
+      "volume_ratio": 0.329,
       "count": 199,
-      "last_closed_at": "2026-12-23T15:00:00+00:00"
+      "last_closed_at": "2026-12-23T20:00:00+00:00"
     },
     "4h": {
       "state": "ok",
-      "label": "偏多观察",
-      "reason": "EMA10>EMA25、RSI 50-70且最近完整K线量比≥1.2",
-      "ema10": 153.3876,
-      "ema25": 153.1927,
-      "rsi14": 55.16,
-      "volume_ratio": 2.111,
+      "label": "观望",
+      "reason": "趋势、动量或放量条件不同时满足",
+      "ema10": 153.8117,
+      "ema25": 153.3871,
+      "rsi14": 50.7,
+      "volume_ratio": 0.49,
       "count": 199,
-      "last_closed_at": "2026-12-23T12:00:00+00:00"
+      "last_closed_at": "2026-12-23T16:00:00+00:00"
     }
   },
   "consensus": {
@@ -45,10 +45,10 @@
   "backtest": {
     "status": "insufficient",
     "bars": 199,
-    "trades": 22,
-    "win_rate_pct": 27.27,
-    "total_return_pct": -8.28,
-    "max_drawdown_pct": 8.28,
+    "trades": 20,
+    "win_rate_pct": 30.0,
+    "total_return_pct": -7.2,
+    "max_drawdown_pct": 7.23,
     "fee_per_side_bps": 10,
     "slippage_per_side_bps": 5,
     "funding_sensitivity_bps_per_trade": 0,
