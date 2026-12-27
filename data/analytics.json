@@ -1,41 +1,41 @@
 {
   "source": "HTX completed candles; rule-based educational research",
-  "fetched_at": "2026-12-27T02:29:22Z",
+  "fetched_at": "2026-12-27T09:23:40Z",
   "status": "ok",
   "analysis_version": "V4",
   "frames": {
     "15m": {
       "state": "ok",
-      "label": "偏空观察",
-      "reason": "EMA10<EMA25、RSI 30-50且最近完整K线量比≥1.2",
-      "ema10": 155.1923,
-      "ema25": 155.243,
-      "rsi14": 42.17,
-      "volume_ratio": 9.273,
+      "label": "观望",
+      "reason": "趋势、动量或放量条件不同时满足",
+      "ema10": 155.4485,
+      "ema25": 155.2876,
+      "rsi14": 93.42,
+      "volume_ratio": 0.715,
       "count": 199,
-      "last_closed_at": "2026-12-27T02:00:00+00:00"
+      "last_closed_at": "2026-12-27T09:00:00+00:00"
     },
     "1h": {
       "state": "ok",
-      "label": "观望",
-      "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 155.2722,
-      "ema25": 155.2553,
-      "rsi14": 38.93,
-      "volume_ratio": 0.443,
+      "label": "偏多观察",
+      "reason": "EMA10>EMA25、RSI 50-70且最近完整K线量比≥1.2",
+      "ema10": 155.2586,
+      "ema25": 155.2321,
+      "rsi14": 54.23,
+      "volume_ratio": 2.179,
       "count": 199,
-      "last_closed_at": "2026-12-27T01:00:00+00:00"
+      "last_closed_at": "2026-12-27T08:00:00+00:00"
     },
     "4h": {
       "state": "ok",
       "label": "观望",
       "reason": "趋势、动量或放量条件不同时满足",
-      "ema10": 155.2058,
-      "ema25": 154.8642,
-      "rsi14": 37.9,
-      "volume_ratio": 0.061,
+      "ema10": 155.226,
+      "ema25": 154.9223,
+      "rsi14": 52.72,
+      "volume_ratio": 0.443,
       "count": 199,
-      "last_closed_at": "2026-12-26T20:00:00+00:00"
+      "last_closed_at": "2026-12-27T04:00:00+00:00"
     }
   },
   "consensus": {
@@ -45,10 +45,10 @@
   "backtest": {
     "status": "insufficient",
     "bars": 199,
-    "trades": 18,
-    "win_rate_pct": 22.22,
-    "total_return_pct": -5.62,
-    "max_drawdown_pct": 5.69,
+    "trades": 22,
+    "win_rate_pct": 18.18,
+    "total_return_pct": -7.09,
+    "max_drawdown_pct": 7.16,
     "fee_per_side_bps": 10,
     "slippage_per_side_bps": 5,
     "funding_sensitivity_bps_per_trade": 0,
