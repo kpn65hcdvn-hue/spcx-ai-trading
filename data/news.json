@@ -1,9 +1,16 @@
 {
   "source": "Spaceflight News API / third-party aggregated headlines",
-  "fetched_at": "2026-12-31T06:04:35Z",
+  "fetched_at": "2026-12-31T14:23:01Z",
   "status": "ok",
   "message": "新闻是第三方聚合，未自动核实真实性或利好利空",
   "articles": [
+    {
+      "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+      "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+      "source": "European Spaceflight",
+      "published_at": "2026-12-31T06:00:24Z",
+      "summary": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a significant reduction in available SpaceX rideshare slots. In a 28 December Czech-language article for the Czech Astronomical Society, Brno Observatory and Planetarium director Jiří Dušek confirmed that the observatory’s BRNOsat […]\r\nThe post Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through appeared first on European Spac"
+    },
     {
       "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
       "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
@@ -23,21 +30,21 @@
       "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
       "source": "Spaceflight Now",
       "published_at": "2026-12-29T17:56:06Z",
-      "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC). "
+      "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC)."
     },
     {
       "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
       "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
       "source": "Spaceflight Now",
       "published_at": "2026-12-26T16:07:23Z",
-      "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 12:07 p.m. PST (3:07 p.m. EST / 2007 UTC).\n\n "
+      "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 12:07 p.m. PST (3:07 p.m. EST / 2007 UTC)."
     },
     {
       "title": "Humanity now has its first Fully Recoverable Rocket",
       "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
       "source": "NASASpaceflight",
       "published_at": "2026-12-23T22:36:15Z",
-      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class…\nThe post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com."
+      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class…\r\nThe post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com."
     },
     {
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
@@ -51,7 +58,7 @@
       "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
       "source": "Spaceflight Now",
       "published_at": "2026-12-22T23:26:38Z",
-      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both parts of the massive rocket during a single mission. "
+      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both parts of the massive rocket during a single mission."
     },
     {
       "title": "Starship Demonstrates Full Reusability on Flight 16",
@@ -136,13 +143,6 @@
       "source": "Spaceflight Now",
       "published_at": "2026-12-14T03:15:41Z",
       "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge."
-    },
-    {
-      "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
-      "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-      "source": "Spaceflight Now",
-      "published_at": "2026-12-14T01:15:02Z",
-      "summary": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC)."
     }
   ]
 }
